@@ -93,3 +93,38 @@ Before we begin coding, let's complete the initial setup for this lesson:
 - The application tests if a new transaction can be added.
 - The application tests if search functionality updates the page correctly.
 
+# The Royal Bank of Flatiron
+
+A React banking application that allows users to view, add, search, and sort transactions. The project also includes a Vitest and React Testing Library test suite covering the application's core functionality.
+
+## Features
+
+- Display transactions when the application loads
+- Add new transactions
+- Search transactions by description or category
+- Sort transactions by description or category
+- Submit new transactions to the backend
+- Automated testing with Vitest and React Testing Library
+
+## Screenshot
+
+![The Royal Bank of Flatiron](./screenshot.png)
+
+## Technologies
+
+- React
+- JavaScript
+- Vitest
+- React Testing Library
+- Vite
+- JSON Server
+- Semantic UI
+
+## Getting Started
+
+### Installation
+
+Clone the repository and install dependencies:
+
+```bash
+npm install
